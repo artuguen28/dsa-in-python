@@ -5,6 +5,20 @@ Each topic includes clean implementations and explanations to help build strong 
 
 ---
 
+## 📁 Structure
+
+```
+data_structures/   Build each structure from scratch (numbered in study order)
+algorithms/        Classic techniques: sorting, searching, recursion, graphs, greedy, DP
+leetcode/          Problems grouped by pattern; see leetcode/README.md for the problem log
+notes/             Big-O cheatsheet and pattern recognition notes
+```
+
+Each topic folder has a `README.md` with the idea, complexity table and edge cases.
+Every file is runnable on its own (`python <file>.py`), with tests under `if __name__ == "__main__":`.
+
+---
+
 ## 📘 Roadmap
 
 ### 1. Foundations
@@ -27,7 +41,7 @@ Each topic includes clean implementations and explanations to help build strong 
 
 ### 3. Algorithms
 #### Sorting
-- [ ] Bubble Sort  
+- [X] Bubble Sort  
 - [ ] Insertion Sort  
 - [ ] Merge Sort  
 - [ ] Quick Sort  
